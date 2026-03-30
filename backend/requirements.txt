@@ -1,0 +1,27 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+sse-starlette==2.2.1
+
+# Data & image processing
+pillow>=10.0.0
+numpy>=1.24.0
+shapely>=2.0.0
+pandas>=2.0.0
+scikit-image>=0.22.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+
+# Deep learning
+keras>=3.0.0
+torch>=2.4.0
+torchvision>=0.19.0
+
+# Segmentation models
+segmenteverygrain>=0.3.0
+sam2
+
+# Optional: Cellpose for grayscale CT image segmentation
+# Uncomment if you need Cellpose support:
+# cellpose>=4.0
